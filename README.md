@@ -32,9 +32,9 @@ Our team built a maritime security prototype for the AWS Global Government Hacka
 - Preprocessed maritime datasets, including vessel tracks and port records, and integrated FastAPI with Amazon S3 to ingest and retrieve the standardized data.
 - Designed threat assessment prompts and convoy rerouting logic and collaborated on the Amazon Bedrock integration.
 
-### Algal Bloom Prediction
+### [Algal Bloom Spectral Analysis](https://github.com/jmishra99/lake-erie-bloom-spectral-analysis)
 
-I compared spectral indices from Sentinel-2 imagery to map seasonal bloom patterns in eastern Lake Erie using chlorophyll-a as an indicator. I also explored combining satellite features and field water-quality measurements in a random forest model.
+In an earlier collaborative study, I compared Sentinel-2 spectral indices to explore seasonal bloom patterns in eastern Lake Erie. The linked repository outlines a planned independent Python workflow for reproducible spectral-index analysis.
 
 ## Technical skills
 
